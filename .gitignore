@@ -22,3 +22,41 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# User data and local sessions
+**/users.json
+**/logged_in_user.json
+
+# Temporary radio files
+**/radio_tmp_*.wav
+
+# Runtime logs
+*.log
+
+# IDE and build files
+.idea/
+.vscode/
+*.iml
+.gradle/
+**/build/
+out/
+
+# Operating system files
+.DS_Store
+Thumbs.db
