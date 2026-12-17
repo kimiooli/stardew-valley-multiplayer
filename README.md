@@ -208,8 +208,6 @@ not an individual contributor's code.
 The project was developed as a collaborative university
 course project by Group 24.
 
-[Original GitHub Repository](https://github.com/advanced-programming-sut-2025/advanced-programming-phase-1-group-24)
-
 [Multiplayer Implementation Branch](https://github.com/advanced-programming-sut-2025/advanced-programming-phase-1-group-24/tree/Nikki-phase2)
 
 This portfolio repository documents the project and
